@@ -38,15 +38,15 @@ export const metadata: Metadata = {
 		title: SITE_TITLE,
 		description: SITE_DESCRIPTION,
 		siteName: SITE_TITLE,
-		images: [{ url: "/favicon.png", alt: SITE_TITLE }],
+		images: [{ url: "/favicon.svg", alt: SITE_TITLE }],
 	},
 	twitter: {
 		card: "summary",
 		title: SITE_TITLE,
 		description: SITE_DESCRIPTION,
-		images: ["/favicon.png"],
+		images: ["/favicon.svg"],
 	},
-	icons: { icon: "/favicon.png" },
+	icons: { icon: { url: "/favicon.svg", type: "image/svg+xml" } },
 };
 
 export const viewport: Viewport = {

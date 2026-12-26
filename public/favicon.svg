@@ -1,0 +1,41 @@
+<svg width="89" height="88" viewBox="0 0 89 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+	<style>
+	.face-start { stop-color: #999999; stop-opacity: 0.5; }
+	.face-end { stop-color: #ffffff; stop-opacity: 1; }
+	.side-start { stop-color: #d9d9d9; stop-opacity: 0.7; }
+	.side-end { stop-color: #737373; stop-opacity: 0.6; }
+
+	@media (prefers-color-scheme: light) {
+		.face-start { stop-color: #666666; }
+		.face-end { stop-color: #000000; }
+		.side-start { stop-color: #262626; }
+		.side-end { stop-color: #8c8c8c; }
+	}
+	</style>
+	<path d="M44.5 44L89 66L44.5 88L0 66L44.5 44Z" fill="url(#paint0_linear_250_2)" />
+	<path d="M44.5 22L89 44L44.5 66L0 44L44.5 22Z" fill="url(#paint1_linear_250_2)" />
+	<path d="M44.5 0L89 22L44.5 44L0 22L44.5 0Z" fill="url(#paint2_linear_250_2)" />
+	<path d="M0 22V66L44.5 88V44L0 22Z" fill="url(#paint3_linear_250_2)" />
+	<defs>
+		<linearGradient id="paint0_linear_250_2" x1="44.5" y1="44" x2="44.5" y2="88"
+			gradientUnits="userSpaceOnUse">
+			<stop class="face-start" offset="0.0192308" />
+			<stop class="face-end" offset="1" />
+		</linearGradient>
+		<linearGradient id="paint1_linear_250_2" x1="44.5" y1="22" x2="44.5" y2="66"
+			gradientUnits="userSpaceOnUse">
+			<stop class="face-start" offset="0.0192308" />
+			<stop class="face-end" offset="1" />
+		</linearGradient>
+		<linearGradient id="paint2_linear_250_2" x1="44.5" y1="0" x2="44.5" y2="44"
+			gradientUnits="userSpaceOnUse">
+			<stop class="face-start" offset="0.0192308" />
+			<stop class="face-end" offset="1" />
+		</linearGradient>
+		<linearGradient id="paint3_linear_250_2" x1="45" y1="64" x2="2" y2="46"
+			gradientUnits="userSpaceOnUse">
+			<stop class="side-start" />
+			<stop class="side-end" offset="1" />
+		</linearGradient>
+	</defs>
+</svg>

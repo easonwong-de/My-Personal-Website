@@ -14,7 +14,7 @@ export default function HomePage() {
 				<StickerStage>
 					<Sticker
 						id="favicon"
-						src="/favicon.png"
+						src="/favicon.svg"
 						alt="Draggable favicon sticker"
 						size="clamp(5.5rem, 9vw, 8.5rem)"
 						tilt={-12}
