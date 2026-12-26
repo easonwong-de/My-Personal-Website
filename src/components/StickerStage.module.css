@@ -1,0 +1,41 @@
+.sticker {
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 5;
+	object-fit: contain;
+	cursor: grab;
+	user-select: none;
+	touch-action: none;
+	transition:
+		transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+		filter 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+	filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.25));
+}
+
+.sticker:hover {
+	filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.34));
+}
+
+.dragging,
+.dragging:hover {
+	cursor: grabbing;
+	z-index: 6;
+	filter: drop-shadow(0 22px 38px rgba(0, 0, 0, 0.52));
+}
+
+.pretextHost {
+	position: relative;
+	display: block;
+}
+
+.pretextLine {
+	position: absolute;
+	white-space: pre;
+	pointer-events: auto;
+}
+
+.pretextLinkLine {
+	display: flex;
+	align-items: baseline;
+}
