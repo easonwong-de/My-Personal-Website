@@ -4,12 +4,7 @@
 	"private": true,
 	"scripts": {
 		"dev": "next dev --webpack",
-		"build": "next build --webpack",
-		"start": "next start",
-		"lint": "eslint",
-		"typecheck": "tsc --noEmit",
-		"fmt": "bun fmt",
-		"fmt:check": "bun fmt --check"
+		"build": "next build --webpack"
 	},
 	"dependencies": {
 		"@gsap/react": "^2.1.2",
@@ -20,13 +15,13 @@
 		"react-dom": "19.1.0"
 	},
 	"devDependencies": {
-		"@eslint/eslintrc": "^3",
 		"@types/node": "^20",
 		"@types/react": "^19",
 		"@types/react-dom": "^19",
-		"eslint": "^9",
-		"eslint-config-next": "15.5.4",
 		"typescript": "^5",
 		"unimport": "^7.0.2"
+	},
+	"engines": {
+		"bun": ">=1.5.0"
 	}
 }
